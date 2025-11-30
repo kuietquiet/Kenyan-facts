@@ -1,0 +1,306 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #ce1126 0%, #fcd116 50%, #007a5e 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #fff;
+    box-shadow: 0 0 30px rgba(206, 17, 38, 0.3);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(135deg, #ce1126 0%, #000000 50%, #007a5e 100%);
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+    border-bottom: 8px solid #fcd116;
+    box-shadow: 0 5px 15px rgba(206, 17, 38, 0.4);
+}
+
+.header h1 {
+    font-size: 3.5em;
+    margin-bottom: 10px;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.header p {
+    font-size: 1.4em;
+    font-style: italic;
+    opacity: 0.95;
+    color: #fcd116;
+    font-weight: 600;
+}
+
+/* Navigation */
+.navbar {
+    background: linear-gradient(90deg, #000000 0%, #ce1126 50%, #000000 100%);
+    padding: 0;
+    box-shadow: 0 4px 8px rgba(206, 17, 38, 0.3);
+}
+
+.nav-tabs {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.nav-tabs li {
+    margin: 0;
+}
+
+.tab-link {
+    display: inline-block;
+    padding: 18px 28px;
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border-bottom: 4px solid transparent;
+    font-weight: 600;
+    font-size: 1.05em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.tab-link:hover {
+    background-color: #ce1126;
+    border-bottom-color: #fcd116;
+    color: #fcd116;
+    transform: translateY(-2px);
+}
+
+.tab-link.active {
+    background-color: #ce1126;
+    border-bottom-color: #fcd116;
+    color: #fcd116;
+    box-shadow: inset 0 -4px 0 #fcd116;
+}
+
+/* Content Area */
+.content {
+    padding: 50px;
+    min-height: 600px;
+}
+
+.tab-content {
+    display: none;
+    animation: fadeIn 0.5s ease;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.tab-content h2 {
+    color: #ce1126;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    border-bottom: 5px solid #fcd116;
+    padding-bottom: 15px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.tab-content h3 {
+    color: #007a5e;
+    margin-top: 25px;
+    margin-bottom: 12px;
+    font-size: 1.5em;
+    font-weight: 700;
+}
+
+.tab-content p {
+    margin-bottom: 18px;
+    color: #444;
+    line-height: 1.9;
+}
+
+/* Info Boxes */
+.info-box {
+    background: linear-gradient(135deg, #fcd116 0%, #fff8e7 100%);
+    border-left: 8px solid #ce1126;
+    border-radius: 8px;
+    padding: 25px;
+    margin-top: 25px;
+    box-shadow: 0 5px 15px rgba(206, 17, 38, 0.2);
+}
+
+.info-box h3 {
+    color: #ce1126;
+    margin-top: 0;
+    font-size: 1.4em;
+}
+
+.info-box ul {
+    margin-left: 25px;
+    color: #333;
+}
+
+.info-box li {
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+/* News Items */
+.news-item {
+    background: linear-gradient(135deg, #f0f8ff 0%, #ffe6e6 100%);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-left: 6px solid #007a5e;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 122, 94, 0.15);
+}
+
+.news-item:hover {
+    transform: translateX(8px);
+    box-shadow: 0 8px 20px rgba(0, 122, 94, 0.3);
+    border-left-color: #fcd116;
+}
+
+.news-item h3 {
+    color: #ce1126;
+    margin-top: 0;
+    font-size: 1.35em;
+}
+
+.news-item.critical {
+    border-left-color: #ce1126;
+    background: linear-gradient(135deg, #ffe6e6 0%, #ffcccc 100%);
+    border-top: 4px solid #ce1126;
+}
+
+.news-item.critical h3 {
+    color: #8b0000;
+}
+
+.date {
+    display: block;
+    margin-top: 12px;
+    color: #007a5e;
+    font-size: 0.95em;
+    font-style: italic;
+    font-weight: 600;
+}
+
+/* Attractions */
+.attraction {
+    background: linear-gradient(135deg, #e8f5e9 0%, #fff9c4 100%);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border-top: 5px solid #ce1126;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 5px 15px rgba(206, 17, 38, 0.15);
+}
+
+.attraction:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(206, 17, 38, 0.25);
+    border-top-color: #fcd116;
+}
+
+.attraction h3 {
+    color: #007a5e;
+    margin-top: 0;
+    font-size: 1.4em;
+    font-weight: 700;
+}
+
+/* Contact Boxes */
+.contact-box {
+    background: linear-gradient(135deg, #f5f5f5 0%, #ffe6e6 100%);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    border-left: 6px solid #fcd116;
+    box-shadow: 0 4px 12px rgba(206, 17, 38, 0.1);
+}
+
+.contact-box h3 {
+    color: #ce1126;
+    margin-top: 0;
+    font-size: 1.3em;
+}
+
+.contact-box p {
+    margin-bottom: 10px;
+    color: #555;
+    font-weight: 500;
+}
+
+/* Footer */
+.footer {
+    background: linear-gradient(90deg, #000000 0%, #ce1126 50%, #000000 100%);
+    color: #fcd116;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    font-weight: 600;
+    border-top: 4px solid #fcd116;
+}
+
+.footer p {
+    margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 2.2em;
+    }
+
+    .nav-tabs {
+        flex-direction: column;
+    }
+
+    .tab-link {
+        display: block;
+        text-align: center;
+        border-bottom: none;
+        border-right: 4px solid transparent;
+    }
+
+    .tab-link:hover,
+    .tab-link.active {
+        border-right-color: #fcd116;
+        border-bottom: none;
+        box-shadow: inset -4px 0 0 #fcd116;
+    }
+
+    .content {
+        padding: 25px;
+    }
+
+    .tab-content h2 {
+        font-size: 1.8em;
+    }
+}
